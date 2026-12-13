@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg/master/scripts/vcpkg.schema.json",
+  "name": "grasscollisionng",
+  "version-string": "0.1.0",
+  "dependencies": [
+    {
+      "name": "spdlog",
+      "default-features": false,
+      "features": [ "wchar" ]
+    },
+    "rapidcsv",
+    "directxtk",
+    "directxmath",
+    "xbyak"
+  ]
+}
