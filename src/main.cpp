@@ -114,7 +114,7 @@ namespace
 		std::sort(cands.begin(), cands.end(), [](const Candidate& a, const Candidate& b) { return a.dist2 < b.dist2; });
 
 		Snapshot next;
-		const int limit = std::min(g_cfg.maxActors, Gs::kMaxActors);
+		const int limit = (g_cfg.maxActors < Gs::kMaxActors) ? g_cfg.maxActors : Gs::kMaxActors;
 		for (const auto& c : cands) {
 			if (next.count >= limit) {
 				break;
